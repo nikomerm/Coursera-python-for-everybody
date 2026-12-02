@@ -1,6 +1,6 @@
 Python for Everybody: Coursera Notes & Exercises
 
-My exercises from Claude and assignments from the Python for Everybody Specialization (University of Michigan, Dr. Charles Severance).
+My exercises from Claude and assignments from the Python for Everybody Specialization (University of Michigan, Coursera, Dr. Charles Severance).
 
 ## Contents 
 1. **Programming for Everybody (Getting Started with Python)**: variables, functions, loops, debugging
